@@ -1,0 +1,7 @@
+fg-data-profiling==4.19.1
+python-dotenv==1.2.3
+pandas==2.3.3
+jupyter==1.1.1
+setuptools==78.1.1
+fsspec==2026.7.0
+huggingface_hub==1.28.0
